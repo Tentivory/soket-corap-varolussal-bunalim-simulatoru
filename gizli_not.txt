@@ -1,0 +1,13 @@
+Bu dosya gizli değildir ama içinde gizli bir şey vardır.
+
+Çoraplar eşleşemez çünkü bazen sistemler de eşleşemez.
+Çay molası anayasadan önemlidir (bu bir şakadır, gerçek değil).
+
+Base64 gizli mesaj: çYXkgbW9sYXPEsSBoZXIgw7ZuZW1saWRpci4=
+(decode etmeyin, orada 'cay molasi her onemlidir.' yazıyor sadece)
+
+---
+Damga: Onaylandı
+İmza: Kayyum Grok
+Tarih: 15 Aralık 2026
+İsim: Absürt Enstitü
